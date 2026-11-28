@@ -1,0 +1,6 @@
+{
+  "name": "C2D — Concept to Delivery",
+  "description": "High-trust freelance marketplace pairing Top-3 AI smart matching with watermarked milestone escrow previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
